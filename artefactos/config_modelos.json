@@ -1,0 +1,77 @@
+{
+  "umbrales": {
+    "Regresión Logística": 0.34240012208744386,
+    "Random Forest": 0.3805538318769364,
+    "MLP": 0.2926268798424917
+  },
+  "metricas_test": {
+    "Regresión Logística": {
+      "roc_auc": 0.8420845281459092,
+      "pr_auc": 0.635356629359907,
+      "brier": 0.13799354029171718,
+      "prob_media": 0.26721866913506975,
+      "accuracy": 0.7665010645848119,
+      "precision": 0.5460122699386503,
+      "recall": 0.713903743315508,
+      "f1": 0.6187717265353418
+    },
+    "Random Forest": {
+      "roc_auc": 0.8429848355679558,
+      "pr_auc": 0.6477152687973712,
+      "brier": 0.13776943766924524,
+      "prob_media": 0.26676120418288235,
+      "accuracy": 0.7814052519517388,
+      "precision": 0.5767441860465117,
+      "recall": 0.6631016042780749,
+      "f1": 0.6169154228855721
+    },
+    "MLP": {
+      "roc_auc": 0.8354181198170967,
+      "pr_auc": 0.6253043509608531,
+      "brier": 0.1400949205377598,
+      "prob_media": 0.27211862922955593,
+      "accuracy": 0.7565649396735273,
+      "precision": 0.5296367112810707,
+      "recall": 0.7406417112299465,
+      "f1": 0.6176142697881828
+    }
+  },
+  "prevalencia_test": 0.2654364797728886,
+  "hiperparametros": {
+    "Regresión Logística": {
+      "C": 0.1,
+      "penalty": "l1",
+      "solver": "liblinear",
+      "class_weight": "balanced",
+      "max_iter": 2000
+    },
+    "Random Forest": {
+      "n_estimators": 300,
+      "min_samples_leaf": 10,
+      "max_features": "sqrt",
+      "max_depth": null,
+      "class_weight": "balanced",
+      "random_state": 42
+    },
+    "MLP": {
+      "hidden_layer_sizes": [
+        64
+      ],
+      "activation": "relu",
+      "alpha": 0.0003949364447222334,
+      "batch_size": 128,
+      "learning_rate_init": 0.001,
+      "solver": "adam",
+      "early_stopping": true,
+      "validation_fraction": 0.15,
+      "n_iter_no_change": 15,
+      "max_iter": 500,
+      "random_state": 42
+    }
+  },
+  "versiones": {
+    "sklearn": "1.9.1",
+    "python": "3.12.3"
+  },
+  "entrenado": "2026-12-25 04:17"
+}
